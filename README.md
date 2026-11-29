@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0011-container-with-most-water) |
+| [0049-group-anagrams](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0049-group-anagrams) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0049-group-anagrams) |
 ## Two Pointers
 |  |
 | ------- |
@@ -18,4 +20,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0011-container-with-most-water) |
+## String
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0049-group-anagrams) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/iammansoorghauri-debug/leetcode/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
